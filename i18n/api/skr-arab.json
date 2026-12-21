@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apierror-are-no-pages": "حالے کُئی صفحہ درجہ بندی کائنی تھیا (ایں ناں تھاں وچ)۔",
+	"apihelp-query+are-ratings-summary": "درجہ بندی تھئے صفحیاں تے اوہناں دیاں درجہ بندیاں دی لسٹ گھنو، اختیاری طور تے ݙتے ناں تھاں نال فلٹر کرکے",
+	"apihelp-query+are-ratings-param-limit": "ݙکھاوݨ آلے درجہ بندی تھئے صفحیاں دی ڳݨتری (طے شدہ 50)",
+	"apihelp-query+are-ratings-param-namespace": "صرف ایں ناں تھاں دے درجہ بندی تھئے صفحے ݙکھاؤ (اختیاری)؛ طے شدہ 0 (<code>NS_MAIN</code>) ہے",
+	"apihelp-query+are-ratings-param-order": "ترتیب، یا تاں چڑھدی ترتیب کیتے <code>ASC</code> یا اتردی ترتیب کیتے <code>DESC</code>",
+	"apihelp-query+are-ratings-example-1": "مرکزی ناں تھاں وچ درجہ بندی تھئے صفحیاں دی لسٹ گھنو",
+	"apihelp-query+are-ratings-example-2": "مرکزی ناں تھاں وچ 100 تئیں درجہ بندی تھئے صفحے گھنو",
+	"apihelp-change-rating-summary": "صفحے دی درجہ بندی بدلو۔",
+	"apihelp-change-rating-param-title": "درجہ بندی کرݨ آلے صفحے دا عنوان۔ <var>pageid</var> نال رلا تے کائنی ورت سڳدے۔",
+	"apihelp-change-rating-param-pageid": "درجہ بندی کرݨ آلے صفحے دی ID۔ <var>title</var> نال رلا تے کائنی ورت سڳدے۔",
+	"apihelp-change-rating-param-reason": "درجہ بندی تبدیلی دی وجہ، Special:Log/ratings وچ لاگ تھیسی۔",
+	"apihelp-change-rating-param-rating-to": "صفحے کیتے نویں درجہ بندی (ݙو اکھر کوڈ ناں جیڑھا <kbd>MediaWiki:Are-ratings</kbd> وچ ݙسایا ڳئے)۔",
+	"apihelp-change-rating-example-1": "\"71040 The Disney Castle\" ناں آلے صفحے دی درجہ بندی \"FA\" وچ بدلو، وجہ \"Meets featured article criteria, as per the vote\" نال"
+}

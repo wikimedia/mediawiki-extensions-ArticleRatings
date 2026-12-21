@@ -1,0 +1,42 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"articleratings-batchrating": "بیچ درجہ بندی",
+	"articleratings-batchrating-error-no-titles": "تُہاکوں درجہ بندی کرݨ آلے صفحیاں دے ناں ݙیوݨے چاہیدے ہِن!",
+	"articleratings-batchrating-error-no-rating": "کُئی درجہ بندی کائنی چُݨی ڳئی!",
+	"articleratings-batchrating-fail": "ہیٹھ ݙتے {{PLURAL:$1|صفحے دی درجہ بندی|صفحیاں دیاں درجہ بندیاں}} تازہ کرݨ وچ ناکام: $2",
+	"articleratings-batchrating-legend": "ہکو ویلے کئی صفحیاں دی درجہ بندی کرو",
+	"articleratings-batchrating-titles": "درجہ بندی کرݨ آلے صفحے",
+	"articleratings-batchrating-new-rating": "نویں درجہ بندی",
+	"articleratings-batchrating-log-summary": "[[Special:BatchRating]] راہیں بیچ درجہ بندی",
+	"articleratings-batchrating-success": "ہیٹھ ݙتے {{PLURAL:$1|صفحے دی درجہ بندی|صفحیاں دیاں درجہ بندیاں}} کامیابی نال تازہ تھئی: $2",
+	"articleratings-batchrating-text": "ہکو ویلے کئی صفحیاں دی تیزی نال درجہ بندی کرݨ کیتے ہیٹھ ݙتا فارم ورتو۔ ہر صفحہ ناں اپݨی لائن تے لکھو۔<br />[[MediaWiki:articleratings-batchrating-log-summary]] اوہ لاگ پیغام ہے جیڑھا [[Special:Log/ratings]] وچ لکھیا ویندے۔",
+	"articleratings-changerating": "درجہ بندی بدلو",
+	"articleratings-changerating-back": "← [[$1]] تے واپس۔",
+	"articleratings-changerating-intro-text": "تساں $1 دی درجہ بندی کیا بدلݨا چاہندے وے؟",
+	"articleratings-changerating-error-invalid-rating": "ݙتی شناخت درست ڄاݨیا درجہ بندی کوڈ (ناں) کائنی",
+	"articleratings-changerating-error-no-changes-requested": "تُہاکوں موجودہ توں وکھری درجہ بندی چُݨݨی چاہیدی ہے!",
+	"articleratings-changerating-no-such-page": "معذرت، صفحہ \"$1\" موجود کائنی۔",
+	"articleratings-changerating-reason": "وجہ:",
+	"articleratings-changerating-success": "درجہ بندی کامیابی نال بدل ڳئی۔",
+	"articleratings-changerating-submit": "جمع کرو",
+	"articleratings-massratings": "وݙے پیمانے تے درجہ بندیاں",
+	"articleratings-massratings-legend": "درجہ بندی دے مطابق صفحے لسٹ کرو",
+	"log-name-ratings": "درجہ تبدیلی لاگ",
+	"log-description-ratings": "ایہہ لاگ صفحاں دے درجاں وچ ساریاں حالیہ تبدیلیاں وکھاندی ہے۔",
+	"logentry-ratings-change": "$1 $3 دا درجہ $5 توں $4 وچ بدلیا",
+	"articleratings-desc": "صفحیاں دی درجہ بندی کیتے پیچیدہ انٹرفیس",
+	"right-batch-rate": "ہکے ویلے ودھ صفحاں دے درجے بدلو",
+	"right-change-rating": "صفحاں دے درجے بدلو",
+	"articleratings-disallowed": "ایں ناں تھاں کیتے درجہ بندیاں دی اجازت کائنی",
+	"articleratings-no-such-page": "صفحہ \"$1\" موجود کائنی۔",
+	"articleratings-change-rating": "درجہ بندی بدلو",
+	"group-reviewer": "جانچݨ آلے",
+	"group-reviewer-member": "جانچݨ آلا",
+	"action-batch-rate": "ہکو ویلے کئی مضمون دیاں درجہ بندیاں بدلو",
+	"action-change-rating": "مضمون درجہ بندیاں بدلو",
+	"articleratings-changerating-log-text": "ایں مضمون تے پچھلیاں درجہ بندی تبدیلیاں:"
+}
