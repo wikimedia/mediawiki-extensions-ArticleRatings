@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"log-name-ratings": "درجہ تبدیلی لاگ",
+	"log-description-ratings": "ایہہ لاگ صفحاں دے درجاں وچ ساریاں حالیہ تبدیلیاں وکھاندی ہے۔",
+	"logentry-ratings-change": "$1 $3 دا درجہ $5 توں $4 وچ بدلیا",
+	"right-change-rating": "صفحاں دے درجے بدلو",
+	"group-reviewer": "جانچݨ آلے",
+	"group-reviewer-member": "جانچݨ آلا",
+	"action-change-rating": "مضمون درجہ بندیاں بدلو"
+}
